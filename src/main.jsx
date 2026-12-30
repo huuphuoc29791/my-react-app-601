@@ -1,9 +1,8 @@
 import { createRoot } from 'react-dom/client';
-import ProductCard from './ProductCard';
-import ProductList from './ProductList';
+import StudentManagement from './StudentManagement';
 
 createRoot(document.getElementById('root')).render(
 	<>
-		<ProductList />
+		<StudentManagement />
 	</>
 );
